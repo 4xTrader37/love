@@ -10,17 +10,12 @@ export function AnimatedHeart({ percentage }: AnimatedHeartProps) {
   const [fillPercentage, setFillPercentage] = useState(0);
 
   useEffect(() => {
-    // Start animation with a short delay after the component is rendered
+    setFillPercentage(0);
     const timer = setTimeout(() => {
       setFillPercentage(percentage);
     }, 100);
     return () => clearTimeout(timer);
   }, [percentage]);
-
-  useEffect(() => {
-    // Reset fill percentage to 0 when the component is shown for a new calculation
-    setFillPercentage(0);
-  }, []);
 
   const gradientId = "heart-fill-gradient";
 

@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
-import { Heart, Loader2 } from "lucide-react";
+import { Heart } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -26,6 +26,7 @@ import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
 import { getCompatibility } from "./actions";
 import { AnimatedHeart } from "@/components/animated-heart";
+import { MeetingHearts } from "@/components/meeting-hearts";
 
 const formSchema = z.object({
   name1: z.string().min(1, "Please enter your name."),
@@ -100,7 +101,7 @@ export default function Home() {
         <CardContent>
           {loading && (
             <div className="flex flex-col items-center justify-center space-y-4 h-80">
-              <Loader2 className="h-16 w-16 animate-spin text-primary" />
+              <MeetingHearts />
               <p className="text-muted-foreground">
                 Calculating your spark...
               </p>
