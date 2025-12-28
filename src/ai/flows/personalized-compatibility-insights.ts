@@ -47,7 +47,7 @@ const prompt = ai.definePrompt({
   Name 2: {{{name2}}}
   Match Percentage: {{{matchPercentage}}}%
 
-  Based on this information, provide a short, personalized compatibility summary, no more than 50 words, that offers a narrative touch to the match score. Focus on the positive aspects and potential strengths of the relationship.
+  Based on this information, provide a short, personalized compatibility summary in Roman Urdu, no more than 50 words, that offers a narrative touch to the match score. Focus on the positive aspects and potential strengths of the relationship.
   `,
 });
 

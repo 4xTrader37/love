@@ -47,7 +47,7 @@ const analyzeNameCompatibilityPrompt = ai.definePrompt({
 
 Consider various factors such as letter frequencies, name meanings, numerological significance, and any other relevant associations to determine the potential connection between these individuals.
 
-Provide a match percentage (0-100) indicating the compatibility score, along with a brief explanation of your analysis.
+Provide a match percentage (0-100) indicating the compatibility score, along with a brief explanation of your analysis in Roman Urdu.
 
 Ensure that the matchPercentage is between 0 and 100.
 `,
